@@ -24,6 +24,31 @@ export const navLinks = [
   { id: "contact", label: "Contact" },
 ];
 
+export const about = {
+  story: [
+    "My journey into software began with a simple curiosity about how apps work behind the screen. That curiosity turned into a B.Tech in Information Technology at Meenakshi College of Engineering, Chennai, where I built strong foundations in Java, data structures and databases.",
+    "Through six internships and hands-on projects like Aakam HRMS and a Recruitment Management System, I learned to build complete applications — secure Spring Boot and Node.js APIs, React frontends, and the SQL databases that hold them together.",
+    "Today I'm growing toward data engineering: designing pipelines and data systems that turn raw information into decisions. I'm looking for a role where I can keep building, keep learning, and ship work that matters.",
+  ],
+  education: {
+    degree: "B.Tech — Information Technology",
+    college: "Meenakshi College of Engineering, Chennai",
+    cgpa: "7.9 / 10",
+    year: "May 2026",
+  },
+  // Short labels shown as small cards; icon names map to lucide icons in About.jsx
+  strengths: [
+    { icon: "server", label: "Backend APIs", detail: "Spring Boot · Node.js" },
+    { icon: "monitor", label: "Frontend", detail: "React · Tailwind CSS" },
+    { icon: "database", label: "Databases", detail: "MySQL · PostgreSQL · MongoDB" },
+    { icon: "shield", label: "Security", detail: "Spring Security · JWT · RBAC" },
+    { icon: "brain", label: "Problem Solving", detail: "DSA · OOP" },
+    { icon: "chart", label: "Data Engineering", detail: "Currently learning" },
+  ],
+  languages: ["English", "Tamil"],
+  location: "Chennai, India",
+};
+
 // Grouped for the Skills section. Keep this in sync with the resume and LinkedIn.
 export const skills = [
   { group: "Languages", items: ["Java", "JavaScript", "TypeScript", "SQL"] },
